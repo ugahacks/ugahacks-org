@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "UGAHacks",
   description:
     "UGAHacks is a hackathon organization at the University of Georgia.",
+  icons: {
+    icon: "/team_images/UGAHacks_12/byte-12.png"
+  },
 };
 
 export default function RootLayout({
