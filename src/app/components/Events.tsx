@@ -477,7 +477,7 @@ const Events: React.FC = () => {
         ref={carousel}
       >
         {/* Cards container */}
-        {[...eventsData].reverse().map((item, index) => (
+        {eventsData.map((item, index) => (
           <div
             key={index}
             className="mx-4 relative snap-always snap-center row-start-1 self-start"
