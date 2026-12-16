@@ -3,6 +3,33 @@ import EventCard from "./EventCard";
 
 const eventsData = [
   {
+    year: 2026,
+    title: "UGAHacks 11",
+    content: (
+      <>
+        UGAHacks 11 cast a spell over the Zell B. Miller Learning Center!
+        From February 6-8, 2026, 500+ hackers from 16 schools and 9 countries, including 336
+        UGA students, swapped wands for keyboards, resulting in{" "}
+        <a
+          className="timeline-links"
+          href="https://ugahacks-11.devpost.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          151 project submissions
+        </a>.
+        Hackers learned from AWS solutions architects, got hands-on with
+        Cox Automotive engineers, and put their questions to NCR Voyix
+        experts. They made almost 1000 slices of pizza and over a thousand stickers vanish
+        over the course of the weekend.
+        UGAHacks 11 captured the enchanting spirit of Magic, 
+        inspiring participants to turn bold ideas into reality and conjure 
+        up spellbinding solutions.
+      </>
+    ),
+    imageUrl: "/timeline-photos/hacks11banner.webp",
+  },
+  {
     year: 2025,
     title: "UGAHacks X",
     content: (
