@@ -7,9 +7,9 @@ export default function Banner() {
           className="duration-300 hover:text-red-300 hover:underline"
           target="_blank"
           rel="noopener noreferrer"
-          href="https://cadathon.ugahacks.com/"
+          href="https://12.ugahacks.com/"
         >
-          CADATHON REGISTRATION NOW OPEN
+          UGAHACKS 12 REGISTRATION NOW OPEN
         </Link>
       </p>
     </div>
